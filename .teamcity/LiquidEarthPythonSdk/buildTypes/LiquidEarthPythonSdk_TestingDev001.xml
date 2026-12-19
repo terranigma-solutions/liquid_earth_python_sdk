@@ -20,7 +20,7 @@
       <param name="env.LOGIN_PASSWORD" value="credentialsJSON:d61e0721-071f-4838-9940-145fe0709afd" spec="password" />
       <param name="env.LOGIN_PAYLOAD" value="grant_type=password&amp;response_type=token id_token&amp;client_id=%env.LOGIN_CLIENT_ID%&amp;scope=openid %env.LOGIN_SCOPE%&amp;username=%env.LOGIN_USER%&amp;password=%env.LOGIN_PASSWORD%" />
       <param name="env.LOGIN_SCOPE" value="%env.LOGIN_CLIENT_ID%" />
-      <param name="env.LOGIN_SUBSCRIPTION_KEY" value="0d7113b9f2054be8b4e1b350f18a7f72" />
+      <param name="env.LOGIN_SUBSCRIPTION_KEY" value="credentialsJSON:6460b480-bf8c-4e93-9d01-7e848526bc7d" spec="password display='normal' label='Dev APIM subscription key (app login API)'" />
       <param name="env.LOGIN_URL" value="https://liquidearthapim-dev001.azure-api.net/user/login_b2c_license" />
       <param name="env.LOGIN_USER" value="miguel@terranigma-solutions.com" />
       <param name="env.PATH_TO_DXF_DATA_PATH_SMALL" value="%env.TERRA_PATH_DEVOPS%/meshes/shafts_small.dxf" />
