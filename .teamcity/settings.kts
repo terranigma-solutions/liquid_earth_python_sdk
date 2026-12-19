@@ -66,7 +66,7 @@ object TestingDev001 : BuildType({
         param("env.LOGIN_USER", "miguel@terranigma-solutions.com")
         param("env.LOGIN_CLIENT_ID", "685e08c0-0aac-42f6-80a9-c57440cd2962")
         param("env.LOGIN_SCOPE", "%env.LOGIN_CLIENT_ID%")
-        param("env.LOGIN_SUBSCRIPTION_KEY", "0d7113b9f2054be8b4e1b350f18a7f72")
+        password("env.LOGIN_SUBSCRIPTION_KEY", "credentialsJSON:6460b480-bf8c-4e93-9d01-7e848526bc7d")
         
         // Path configurations
         param("env.DXF_DATA_PATH", "%env.TERRA_PATH_DEVOPS%/meshes/upc_surface.dxf")
